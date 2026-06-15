@@ -1,0 +1,122 @@
+body{
+    font-family:'Poppins',sans-serif;
+    transition:0.3s;
+}
+
+.brand-logo{
+    font-family:'Playfair Display',serif;
+    font-size:32px;
+    font-weight:700;
+    color:#6F4E37 !important;
+}
+
+.section-title{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+}
+
+.slider-image{
+    height:100vh;
+    object-fit:cover;
+    filter:brightness(60%);
+}
+
+.carousel-caption{
+    bottom:30%;
+}
+
+.carousel-caption h1{
+    font-size:50px;
+    font-family:'Playfair Display',serif;
+}
+
+.menu-img{
+    height:250px;
+    object-fit:cover;
+}
+
+.menu-card{
+    transition:0.3s;
+}
+
+.menu-card:hover{
+    transform:translateY(-10px);
+}
+
+.promo-section{
+    background:#6F4E37;
+    color:white;
+}
+
+.footer{
+    background:#222;
+    color:white;
+}
+
+.footer a{
+    color:white;
+    font-size:25px;
+}
+
+#backToTop{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    display:none;
+    z-index:999;
+}
+
+.dark-mode{
+    background:#121212;
+    color:white;
+}
+
+.dark-mode .navbar{
+    background:#1f1f1f !important;
+}
+/* Tombol mode normal */
+/* Mode siang */
+#darkModeBtn{
+    color: black !important;
+    border-color: black !important;
+    transition: 0.3s;
+}
+
+/* Mode malam */
+.dark-mode #darkModeBtn{
+    color: white !important;
+    border-color: white !important;
+}
+.dark-mode .navbar{
+    background:#1f1f1f !important;
+}
+
+.dark-mode .nav-link{
+    color: white !important;
+}
+.dark-mode .brand-logo{
+    color: white !important;
+}
+
+.dark-mode .card{
+    background:#1f1f1f;
+    color:white;
+}
+
+.dark-mode .bg-light{
+    background:#1f1f1f !important;
+}
+
+@media(max-width:768px){
+
+    .carousel-caption h1{
+        font-size:32px;
+    }
+
+   .slider-image{
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+    object-position:center;
+}
+}
